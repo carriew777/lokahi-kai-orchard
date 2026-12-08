@@ -1,0 +1,27 @@
+
+backend:
+  name: github
+  repo: carriew777/lokahi-kai-orchard
+  branch: main
+
+local_backend: true
+
+media_folder: "assets"
+public_folder: "/assets"
+
+collections:
+  - name: "pages"
+    label: "Website Pages"
+    files:
+      - name: "home"
+        label: "Homepage"
+        file: "content/home.json"
+        format: "json"
+        fields:
+          - label: "Homepage Headline"
+            name: "hero_title"
+            widget: "string"
+
+          - label: "Homepage Photo"
+            name: "hero_image"
+            widget: "image"
