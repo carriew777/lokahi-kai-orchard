@@ -1,0 +1,35 @@
+{
+  "texts": {
+    "t001": "Grow, share, and live with the land.",
+    "t002": "Experience everyday orchard life through hands-on projects, shared spaces and community.",
+    "t003": "Work trade, with community at its heart.",
+    "t004": "Volunteers may help with gardening, harvesting, mulching, composting, and care of shared spaces. The exact activities, schedule, accommodation, and requirements are listed on Worldpackers.",
+    "t005": "Expect a rustic, off-grid setting, shared meals and meaningful time outdoors. Read the current listing carefully before applying.",
+    "t006": "Connection in simple things",
+    "t007": "Photographs of life at the property. Activities vary with the people, weather and season.",
+    "t008": "Yoga & meditation",
+    "t009": "The shala is a lovely setting for personal practice and reflection.",
+    "t010": "Communal meals",
+    "t011": "Food and conversation bring people together around the table.",
+    "t012": "Music & conversation",
+    "t013": "Unhurried moments make space for creativity and connection.",
+    "t014": "Evenings together",
+    "t015": "Community gatherings are part of the story of this place, when circumstances allow.",
+    "t016": "Where rainforest meets the Pacific.",
+    "t017": "The surrounding coastline offers dramatic volcanic landscapes and ocean views. Stay on permitted paths, respect local access rules and keep well away from cliffs, surf and hazardous water conditions.",
+    "t018": "Ask the host about appropriate places to visit and current conditions.",
+    "t019": "Come as you are.",
+    "t020": "Explore availability and the latest stay details with our host on Airbnb."
+  },
+  "images": {
+    "i001": "/assets/harvest.webp",
+    "i002": "/assets/yoga-class.webp",
+    "i003": "/assets/community-dinner.webp",
+    "i004": "/assets/evening-gathering.webp",
+    "i005": "/assets/fire.webp",
+    "i006": "/assets/coast.webp"
+  },
+  "backgrounds": {
+    "b001": "/assets/fruit-harvest.webp"
+  }
+}

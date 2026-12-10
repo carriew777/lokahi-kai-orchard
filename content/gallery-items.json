@@ -1,0 +1,226 @@
+{
+  "photos": [
+    {
+      "group": "The land",
+      "image": "/assets/rainbow.webp",
+      "caption": "Rainbow over the orchard",
+      "alt": "Rainbow over the orchard"
+    },
+    {
+      "group": "The land",
+      "image": "/assets/harvest.webp",
+      "caption": "A colorful harvest",
+      "alt": "A colorful harvest"
+    },
+    {
+      "group": "The land",
+      "image": "/assets/trees.webp",
+      "caption": "Citrus trees",
+      "alt": "Citrus trees"
+    },
+    {
+      "group": "The land",
+      "image": "/assets/banana.webp",
+      "caption": "Banana plants",
+      "alt": "Banana plants"
+    },
+    {
+      "group": "The land",
+      "image": "/assets/planting.webp",
+      "caption": "Working in the garden",
+      "alt": "Working in the garden"
+    },
+    {
+      "group": "The land",
+      "image": "/assets/wood.webp",
+      "caption": "Hügelkultur wood layer",
+      "alt": "Hügelkultur wood layer"
+    },
+    {
+      "group": "The land",
+      "image": "/assets/mulch.webp",
+      "caption": "Organic material layer",
+      "alt": "Organic material layer"
+    },
+    {
+      "group": "The land",
+      "image": "/assets/coast.webp",
+      "caption": "The volcanic coastline",
+      "alt": "The volcanic coastline"
+    },
+    {
+      "group": "The land",
+      "image": "/assets/garden.webp",
+      "caption": "The orchard in bloom",
+      "alt": "The orchard in bloom"
+    },
+    {
+      "group": "The land",
+      "image": "/assets/fruit-basket.webp",
+      "caption": "Banana harvest with tropical flowers",
+      "alt": "Banana harvest with tropical flowers"
+    },
+    {
+      "group": "The land",
+      "image": "/assets/fruit-display.webp",
+      "caption": "Fruit stand harvest",
+      "alt": "Fruit stand harvest"
+    },
+    {
+      "group": "The land",
+      "image": "/assets/raised-bed.webp",
+      "caption": "Growing beds in the orchard",
+      "alt": "Growing beds in the orchard"
+    },
+    {
+      "group": "The land",
+      "image": "/assets/orchard-dogs.webp",
+      "caption": "Orchard companions",
+      "alt": "Orchard companions"
+    },
+    {
+      "group": "Spaces",
+      "image": "/assets/cabin.webp",
+      "caption": "Cabin among the trees",
+      "alt": "Cabin among the trees"
+    },
+    {
+      "group": "Spaces",
+      "image": "/assets/bedroom-bright.webp",
+      "caption": "A rustic sleeping space",
+      "alt": "A rustic sleeping space"
+    },
+    {
+      "group": "Spaces",
+      "image": "/assets/lounge.webp",
+      "caption": "The shared lounge",
+      "alt": "The shared lounge"
+    },
+    {
+      "group": "Spaces",
+      "image": "/assets/dining.webp",
+      "caption": "Communal dining area",
+      "alt": "Communal dining area"
+    },
+    {
+      "group": "Spaces",
+      "image": "/assets/yoga-class.webp",
+      "caption": "The open-air shala",
+      "alt": "The open-air shala"
+    },
+    {
+      "group": "Spaces",
+      "image": "/assets/shower.webp",
+      "caption": "Outdoor shower",
+      "alt": "Outdoor shower"
+    },
+    {
+      "group": "Spaces",
+      "image": "/assets/barn-night.webp",
+      "caption": "The barn at night",
+      "alt": "The barn at night"
+    },
+    {
+      "group": "Spaces",
+      "image": "/assets/barn-sunlit.webp",
+      "caption": "Sunlit communal barn",
+      "alt": "Sunlit communal barn"
+    },
+    {
+      "group": "Spaces",
+      "image": "/assets/kitchen-wide.webp",
+      "caption": "Open-air communal kitchen",
+      "alt": "Open-air communal kitchen"
+    },
+    {
+      "group": "Spaces",
+      "image": "/assets/kitchen-detail.webp",
+      "caption": "Shared kitchen details",
+      "alt": "Shared kitchen details"
+    },
+    {
+      "group": "Spaces",
+      "image": "/assets/compost-bathroom.webp",
+      "caption": "Rustic compost bathroom",
+      "alt": "Rustic compost bathroom"
+    },
+    {
+      "group": "Spaces",
+      "image": "/assets/tidepool.webp",
+      "caption": "Nearby coastal tide pool",
+      "alt": "Nearby coastal tide pool"
+    },
+    {
+      "group": "Spaces",
+      "image": "/assets/cave-ocean.webp",
+      "caption": "Volcanic coastal cave",
+      "alt": "Volcanic coastal cave"
+    },
+    {
+      "group": "Community",
+      "image": "/assets/meditation.webp",
+      "caption": "A moment of meditation",
+      "alt": "A moment of meditation"
+    },
+    {
+      "group": "Community",
+      "image": "/assets/mandala.webp",
+      "caption": "Resting in the shala",
+      "alt": "People relaxing on a mandala floor design"
+    },
+    {
+      "group": "Community",
+      "image": "/assets/gathering.webp",
+      "caption": "Gathering outdoors",
+      "alt": "Gathering outdoors"
+    },
+    {
+      "group": "Community",
+      "image": "/assets/feast.webp",
+      "caption": "Food around the table",
+      "alt": "Food around the table"
+    },
+    {
+      "group": "Community",
+      "image": "/assets/music.webp",
+      "caption": "Music in the garden",
+      "alt": "Music in the garden"
+    },
+    {
+      "group": "Community",
+      "image": "/assets/fire.webp",
+      "caption": "An evening gathering",
+      "alt": "An evening gathering"
+    },
+    {
+      "group": "Community",
+      "image": "/assets/tea.webp",
+      "caption": "Tea at the shared table",
+      "alt": "Tea at the shared table"
+    },
+    {
+      "group": "Community",
+      "image": "/assets/yoga-class.webp",
+      "caption": "Group yoga in the shala",
+      "alt": "Group yoga in the shala"
+    },
+    {
+      "group": "Community",
+      "image": "/assets/community-dinner.webp",
+      "caption": "A shared meal",
+      "alt": "A shared meal"
+    },
+    {
+      "group": "Community",
+      "image": "/assets/evening-gathering.webp",
+      "caption": "Evening gathering",
+      "alt": "Evening gathering"
+    },
+    {
+      "group": "Community",
+      "image": "/assets/fruit-harvest.webp",
+      "caption": "Harvesting from the orchard",
+      "alt": "Harvesting from the orchard"
+    }
+  ]
+}
