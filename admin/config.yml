@@ -2,7 +2,7 @@
 backend:
   name: github
   repo: carriew777/lokahi-kai-orchard
-  branch: redesign-v3
+  branch: main
 
 local_backend: true
 
