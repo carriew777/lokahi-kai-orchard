@@ -1,27 +1,7 @@
-(()=>{const b=document.querySelector('.menu-button'),n=document.querySelector('#main-nav');if(!b||!n)return;function set(open){n.classList.toggle('is-open',open);b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'Close menu':'Open menu')}b.addEventListener('click',()=>set(b.getAttribute('aria-expanded')!=='true'));n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>set(false)));document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});document.addEventListener('click',e=>{if(!b.contains(e.target)&&!n.contains(e.target))set(false)})})();
+const menu=document.querySelector('.menu'),nav=document.querySelector('#nav');if(menu&&nav){menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open)});nav.addEventListener('click',e=>{if(e.target.closest('a')){menu.setAttribute('aria-expanded','false');nav.classList.remove('open')}});document.addEventListener('keydown',e=>{if(e.key==='Escape'){menu.setAttribute('aria-expanded','false');nav.classList.remove('open')}})}
+if(location.pathname.endsWith('/')||location.pathname.endsWith('/index.html')){const routes={plants:'orchard.html',projects:'orchard.html#projects',care:'orchard.html'};if(routes[location.hash.slice(1)])location.replace(routes[location.hash.slice(1)])}
+document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('[data-group]').forEach(g=>g.hidden=b.dataset.filter!=='All'&&g.dataset.group!==b.dataset.filter)}));const dialog=document.querySelector('#lightbox');if(dialog&&typeof dialog.showModal==='function'){let last;document.querySelectorAll('.photo').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();last=a;dialog.querySelector('img').src=a.href;dialog.querySelector('img').alt=a.dataset.caption;dialog.querySelector('p').textContent=a.dataset.caption;dialog.showModal()}));dialog.querySelector('.close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});dialog.addEventListener('close',()=>last?.focus())}
 
-/* Load homepage content from Decap CMS */
-const heroTitle = document.getElementById("hero-title");
-const heroImage = document.getElementById("hero-image");
-
-if (heroTitle && heroImage) {
-  fetch("/content/home.json")
-    .then(response => {
-      if (!response.ok) {
-        throw new Error("Homepage content not found");
-      }
-      return response.json();
-    })
-    .then(data => {
-      if (data.hero_title) {
-        heroTitle.textContent = data.hero_title;
-      }
-
-      if (data.hero_image) {
-        heroImage.src = data.hero_image;
-      }
-    })
-    .catch(error => {
-      console.error("CMS content error:", error);
-    });
-}
+// Decap CMS editable homepage fields
+const cmsHero=document.getElementById('cms-home-hero');
+if(cmsHero){fetch('/content/home.json').then(r=>{if(!r.ok)throw new Error('CMS content unavailable');return r.json()}).then(data=>{const title=document.getElementById('hero-title');if(title&&data.hero_title){const plain=title.textContent.replace(/\s+/g,' ').trim();if(plain!==data.hero_title)title.textContent=data.hero_title;}if(data.hero_image)cmsHero.style.setProperty('--hero',`url("${encodeURI(data.hero_image)}")`);}).catch(e=>console.warn('Homepage CMS content:',e));}
