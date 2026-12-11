@@ -1,0 +1,35 @@
+{
+  "texts": {
+    "t001": "Growing with the rainforest.",
+    "t002": "A living orchard where the soil, the seasons and the community shape what grows.",
+    "t003": "Abundance in the trees.",
+    "t004": "Citrus, bananas, and other tropical plants shape the seasonal rhythm of the property. What is ripe changes through the year, bringing different colors and flavors into daily life.",
+    "t005": "What is ripe changes with the season, so ask the host before harvesting.",
+    "t006": "Care for the land",
+    "t007": "A look at the hands-on projects and everyday practices behind the orchard.",
+    "t008": "Hügelkultur beds",
+    "t009": "Woody material and organic matter are layered into garden beds, where decomposition contributes organic matter to the soil.",
+    "t010": "Composting",
+    "t011": "Plant material can be transformed into valuable organic matter instead of being discarded.",
+    "t012": "Mulching",
+    "t013": "Covering soil with organic material helps protect it and supports moisture management.",
+    "t014": "Harvesting fruit",
+    "t015": "Watching fruit ripen and gathering it at the right moment connects the orchard with everyday meals.",
+    "t016": "From branches to growing beds.",
+    "t017": "These photographs document the orchard’s Hügelkultur project: a base of logs, branches and bamboo, followed by layers of green material and soil as the bed develops.",
+    "t018": "It is an example of working with available organic resources and learning from the land over time.",
+    "t019": "Come as you are.",
+    "t020": "Explore availability and the latest stay details with our host on Airbnb."
+  },
+  "images": {
+    "i001": "/assets/sunlit-citrus.webp",
+    "i002": "/assets/wood.webp",
+    "i003": "/assets/mulch.webp",
+    "i004": "/assets/planting.webp",
+    "i005": "/assets/harvest.webp",
+    "i006": "/assets/mulch.webp"
+  },
+  "backgrounds": {
+    "b001": "/assets/harvest.webp"
+  }
+}

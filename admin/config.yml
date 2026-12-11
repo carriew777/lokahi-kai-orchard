@@ -1,27 +1,620 @@
-
+# Lokahi Kai Orchard — full-site Decap CMS
+# For staging, change branch: main to the staging branch before testing.
 backend:
   name: github
   repo: carriew777/lokahi-kai-orchard
   branch: main
-
 local_backend: true
-
-media_folder: "assets"
-public_folder: "/assets"
-
+media_folder: assets
+public_folder: /assets
 collections:
-  - name: "pages"
-    label: "Website Pages"
-    files:
-      - name: "home"
-        label: "Homepage"
-        file: "content/home.json"
-        format: "json"
-        fields:
-          - label: "Homepage Headline"
-            name: "hero_title"
-            widget: "string"
-
-          - label: "Homepage Photo"
-            name: "hero_image"
-            widget: "image"
+- name: pages
+  label: Website Pages
+  files:
+  - name: index
+    label: Homepage
+    file: content/index.json
+    format: json
+    fields:
+    - label: Page headings and descriptions
+      name: texts
+      widget: object
+      collapsed: true
+      fields:
+      - label: H1 · Rooted in nature. Open to possibility.
+        name: t001
+        widget: text
+      - label: Under Rooted in nature. Open to po · Slow down, reconnect with the land, and di
+        name: t002
+        widget: text
+      - label: H2 · A little closer to nature.
+        name: t003
+        widget: text
+      - label: Under A little closer to nature. · In the lush landscape of Pāhoa, Lokahi Kai
+        name: t004
+        widget: text
+      - label: Under A little closer to nature. · Come for a nature-centered stay, spend tim
+        name: t005
+        widget: text
+      - label: H2 · Three ways to experience Lokahi Kai
+        name: t006
+        widget: text
+      - label: Under Three ways to experience Lok · Make space for rest, curiosity and connect
+        name: t007
+        widget: text
+      - label: H3 · Sleep among the trees
+        name: t008
+        widget: text
+      - label: Under Sleep among the trees · Rustic accommodations and shared spaces in
+        name: t009
+        widget: text
+      - label: H3 · Make room for stillness
+        name: t010
+        widget: text
+      - label: Under Make room for stillness · Self-guided meditation and time for reflec
+        name: t011
+        widget: text
+      - label: H3 · Grow with the land
+        name: t012
+        widget: text
+      - label: Under Grow with the land · Discover the orchard, growing beds and han
+        name: t013
+        widget: text
+      - label: H2 · The beauty of ordinary moments.
+        name: t014
+        widget: text
+      - label: Under The beauty of ordinary momen · Shared meals, music, time in the garden, q
+        name: t015
+        widget: text
+      - label: H2 · Come as you are.
+        name: t016
+        widget: text
+      - label: Under Come as you are. · Explore availability and the latest stay d
+        name: t017
+        widget: text
+    - label: Page photographs
+      name: images
+      widget: object
+      collapsed: true
+      fields:
+      - label: Photo 1 · Lush orchard greenery and fruit trees.
+        name: i001
+        widget: image
+      - label: Photo 2 · Sleep among the trees
+        name: i002
+        widget: image
+      - label: Photo 3 · Make room for stillness
+        name: i003
+        widget: image
+      - label: Photo 4 · Grow with the land
+        name: i004
+        widget: image
+      - label: Photo 5 · The beauty of ordinary moments.
+        name: i005
+        widget: image
+    - label: Hero and background photographs
+      name: backgrounds
+      widget: object
+      collapsed: true
+      fields:
+      - label: Background 1 · Homepage hero
+        name: b001
+        widget: image
+  - name: stay
+    label: Retreat & Stay
+    file: content/stay.json
+    format: json
+    fields:
+    - label: Page headings and descriptions
+      name: texts
+      widget: object
+      collapsed: true
+      fields:
+      - label: H1 · Stay close to the land. Make room to unwind.
+        name: t001
+        widget: text
+      - label: Under Stay close to the land. Make · Rest in the rainforest, share simple space
+        name: t002
+        widget: text
+      - label: H2 · A place to rest.
+        name: t003
+        widget: text
+      - label: Under A place to rest. · The orchard offers a rustic, community-ori
+        name: t004
+        widget: text
+      - label: H2 · Spaces to settle into
+        name: t005
+        widget: text
+      - label: Under Spaces to settle into · A glimpse of the property and its shared a
+        name: t006
+        widget: text
+      - label: H3 · The communal barn
+        name: t007
+        widget: text
+      - label: Under The communal barn · A welcoming shared dining and kitchen spac
+        name: t008
+        widget: text
+      - label: H3 · Outdoor shower
+        name: t009
+        widget: text
+      - label: Under Outdoor shower · A rustic shower surrounded by greenery.
+        name: t010
+        widget: text
+      - label: H3 · Yoga shala
+        name: t011
+        widget: text
+      - label: Under Yoga shala · A sheltered open-air space for quiet pract
+        name: t012
+        widget: text
+      - label: H2 · Is this stay right for you?
+        name: t013
+        widget: text
+      - label: Under Is this stay right for you? · An off-grid stay comes with a different se
+        name: t014
+        widget: text
+      - label: Under Is this stay right for you? · The property has simple sleeping spaces an
+        name: t015
+        widget: text
+      - label: Under Is this stay right for you? · The property lives off-grid with solar ele
+        name: t016
+        widget: text
+      - label: 'Under Is this stay right for you? · Consider rain protection, suitable shoes, '
+        name: t017
+        widget: text
+      - label: Under Is this stay right for you? · Arrange transportation with the host befor
+        name: t018
+        widget: text
+      - label: Under Is this stay right for you? · Confirm current inclusions, community expe
+        name: t019
+        widget: text
+      - label: H2 · Stillness, in your own rhythm.
+        name: t020
+        widget: text
+      - label: Under Stillness, in your own rhyth · Our nature-centered setting invites self-g
+        name: t021
+        widget: text
+      - label: 'Under Stillness, in your own rhyth · Ask the host about current group sessions '
+        name: t022
+        widget: text
+      - label: H2 · A retreat shaped by nature
+        name: t023
+        widget: text
+      - label: Under A retreat shaped by nature · These are examples of the atmosphere and a
+        name: t024
+        widget: text
+      - label: H3 · Meditation & movement
+        name: t025
+        widget: text
+      - label: Under Meditation & movement · Make time for self-guided meditation, yoga
+        name: t026
+        widget: text
+      - label: H3 · Garden immersion
+        name: t027
+        widget: text
+      - label: Under Garden immersion · Experience the orchard and ask about oppor
+        name: t028
+        widget: text
+      - label: H3 · Community & connection
+        name: t029
+        widget: text
+      - label: Under Community & connection · Enjoy the possibility of conversation, sha
+        name: t030
+        widget: text
+      - label: H2 · From morning light to evening quiet
+        name: t031
+        widget: text
+      - label: Under From morning light to evenin · An illustrative rhythm, not a scheduled re
+        name: t032
+        widget: text
+      - label: H3 · Begin slowly
+        name: t033
+        widget: text
+      - label: Under Begin slowly · Meditation, stretching or a quiet walk.
+        name: t034
+        widget: text
+      - label: H3 · Connect with the land
+        name: t035
+        widget: text
+      - label: Under Connect with the land · Spend time in the orchard, rest or explore
+        name: t036
+        widget: text
+      - label: H3 · Make space
+        name: t037
+        widget: text
+      - label: Under Make space · Read, journal or enjoy the shared spaces.
+        name: t038
+        widget: text
+      - label: H3 · Gather and unwind
+        name: t039
+        widget: text
+      - label: Under Gather and unwind · Conversation, a shared table or quiet refl
+        name: t040
+        widget: text
+      - label: H2 · Interested in a hosted program?
+        name: t041
+        widget: text
+      - label: Under Interested in a hosted progr · Contact the host to ask about upcoming pro
+        name: t042
+        widget: text
+      - label: H2 · Discover the orchard
+        name: t043
+        widget: text
+      - label: Under Discover the orchard · A more detailed look at the spaces that sh
+        name: t044
+        widget: text
+      - label: H3 · Communal kitchen & shared dining
+        name: t045
+        widget: text
+      - label: Under Communal kitchen & shared di · Cook, eat, and gather in an open-air space
+        name: t046
+        widget: text
+      - label: H3 · Nearby coastline
+        name: t047
+        widget: text
+      - label: Under Nearby coastline · Volcanic tide pools and ocean views are pa
+        name: t048
+        widget: text
+      - label: H3 · Simple off-grid facilities
+        name: t049
+        widget: text
+      - label: Under Simple off-grid facilities · Expect practical, rustic amenities that re
+        name: t050
+        widget: text
+      - label: H3 · Shared
+        name: t051
+        widget: text
+      - label: Under Shared · Communal spaces invite conversation, meals
+        name: t052
+        widget: text
+      - label: H3 · Natural
+        name: t053
+        widget: text
+      - label: Under Natural · Rainforest greenery, birdsong, and changin
+        name: t054
+        widget: text
+      - label: H3 · Grounded
+        name: t055
+        widget: text
+      - label: Under Grounded · Please check Airbnb for the exact faciliti
+        name: t056
+        widget: text
+      - label: H2 · Come as you are.
+        name: t057
+        widget: text
+      - label: Under Come as you are. · Explore availability and the latest stay d
+        name: t058
+        widget: text
+    - label: Page photographs
+      name: images
+      widget: object
+      collapsed: true
+      fields:
+      - label: Photo 1 · A place to rest.
+        name: i001
+        widget: image
+      - label: Photo 2 · The communal barn
+        name: i002
+        widget: image
+      - label: Photo 3 · Outdoor shower
+        name: i003
+        widget: image
+      - label: Photo 4 · Yoga shala
+        name: i004
+        widget: image
+      - label: Photo 5 · Stillness, in your own rhythm.
+        name: i005
+        widget: image
+      - label: Photo 6 · Meditation & movement
+        name: i006
+        widget: image
+      - label: Photo 7 · Garden immersion
+        name: i007
+        widget: image
+      - label: Photo 8 · Community & connection
+        name: i008
+        widget: image
+      - label: Photo 9 · Interested in a hosted program?
+        name: i009
+        widget: image
+      - label: Photo 10 · Open-air communal kitchen and dining area
+        name: i010
+        widget: image
+      - label: Photo 11 · Rocky coastal tide pool near the orchard
+        name: i011
+        widget: image
+      - label: Photo 12 · Rustic compost bathroom building
+        name: i012
+        widget: image
+    - label: Hero and background photographs
+      name: backgrounds
+      widget: object
+      collapsed: true
+      fields:
+      - label: Background 1 · Page hero
+        name: b001
+        widget: image
+  - name: work_trade
+    label: Work Trade / Volunteer
+    file: content/work-trade.json
+    format: json
+    fields:
+    - label: Page headings and descriptions
+      name: texts
+      widget: object
+      collapsed: true
+      fields:
+      - label: H1 · Grow, share, and live with the land.
+        name: t001
+        widget: text
+      - label: Under Grow, share, and live with t · Experience everyday orchard life through h
+        name: t002
+        widget: text
+      - label: H2 · Work trade, with community at its heart.
+        name: t003
+        widget: text
+      - label: Under Work trade, with community a · Volunteers may help with gardening, harves
+        name: t004
+        widget: text
+      - label: 'Under Work trade, with community a · Expect a rustic, off-grid setting, shared '
+        name: t005
+        widget: text
+      - label: H2 · Connection in simple things
+        name: t006
+        widget: text
+      - label: Under Connection in simple things · Photographs of life at the property. Activ
+        name: t007
+        widget: text
+      - label: H3 · Yoga & meditation
+        name: t008
+        widget: text
+      - label: Under Yoga & meditation · The shala is a lovely setting for personal
+        name: t009
+        widget: text
+      - label: H3 · Communal meals
+        name: t010
+        widget: text
+      - label: Under Communal meals · Food and conversation bring people togethe
+        name: t011
+        widget: text
+      - label: H3 · Music & conversation
+        name: t012
+        widget: text
+      - label: Under Music & conversation · Unhurried moments make space for creativit
+        name: t013
+        widget: text
+      - label: H3 · Evenings together
+        name: t014
+        widget: text
+      - label: Under Evenings together · Community gatherings are part of the story
+        name: t015
+        widget: text
+      - label: H2 · Where rainforest meets the Pacific.
+        name: t016
+        widget: text
+      - label: 'Under Where rainforest meets the P · The surrounding coastline offers dramatic '
+        name: t017
+        widget: text
+      - label: Under Where rainforest meets the P · Ask the host about appropriate places to v
+        name: t018
+        widget: text
+      - label: H2 · Come as you are.
+        name: t019
+        widget: text
+      - label: Under Come as you are. · Explore availability and the latest stay d
+        name: t020
+        widget: text
+    - label: Page photographs
+      name: images
+      widget: object
+      collapsed: true
+      fields:
+      - label: Photo 1 · Fresh bananas and flowers harvested from the orchard
+        name: i001
+        widget: image
+      - label: Photo 2 · Yoga & meditation
+        name: i002
+        widget: image
+      - label: Photo 3 · Communal meals
+        name: i003
+        widget: image
+      - label: Photo 4 · Music & conversation
+        name: i004
+        widget: image
+      - label: Photo 5 · Evenings together
+        name: i005
+        widget: image
+      - label: Photo 6 · Where rainforest meets the Pacific.
+        name: i006
+        widget: image
+    - label: Hero and background photographs
+      name: backgrounds
+      widget: object
+      collapsed: true
+      fields:
+      - label: Background 1 · Page hero
+        name: b001
+        widget: image
+  - name: orchard
+    label: The Orchard & Projects
+    file: content/orchard.json
+    format: json
+    fields:
+    - label: Page headings and descriptions
+      name: texts
+      widget: object
+      collapsed: true
+      fields:
+      - label: H1 · Growing with the rainforest.
+        name: t001
+        widget: text
+      - label: Under Growing with the rainforest. · A living orchard where the soil, the seaso
+        name: t002
+        widget: text
+      - label: H2 · Abundance in the trees.
+        name: t003
+        widget: text
+      - label: Under Abundance in the trees. · Citrus, bananas, and other tropical plants
+        name: t004
+        widget: text
+      - label: Under Abundance in the trees. · What is ripe changes with the season, so a
+        name: t005
+        widget: text
+      - label: H2 · Care for the land
+        name: t006
+        widget: text
+      - label: Under Care for the land · A look at the hands-on projects and everyd
+        name: t007
+        widget: text
+      - label: H3 · Hügelkultur beds
+        name: t008
+        widget: text
+      - label: Under Hügelkultur beds · Woody material and organic matter are laye
+        name: t009
+        widget: text
+      - label: H3 · Composting
+        name: t010
+        widget: text
+      - label: Under Composting · Plant material can be transformed into val
+        name: t011
+        widget: text
+      - label: H3 · Mulching
+        name: t012
+        widget: text
+      - label: 'Under Mulching · Covering soil with organic material helps '
+        name: t013
+        widget: text
+      - label: H3 · Harvesting fruit
+        name: t014
+        widget: text
+      - label: Under Harvesting fruit · Watching fruit ripen and gathering it at t
+        name: t015
+        widget: text
+      - label: H2 · From branches to growing beds.
+        name: t016
+        widget: text
+      - label: Under From branches to growing bed · These photographs document the orchard’s H
+        name: t017
+        widget: text
+      - label: Under From branches to growing bed · It is an example of working with available
+        name: t018
+        widget: text
+      - label: H2 · Come as you are.
+        name: t019
+        widget: text
+      - label: Under Come as you are. · Explore availability and the latest stay d
+        name: t020
+        widget: text
+    - label: Page photographs
+      name: images
+      widget: object
+      collapsed: true
+      fields:
+      - label: Photo 1 · Abundance in the trees.
+        name: i001
+        widget: image
+      - label: Photo 2 · Hügelkultur beds
+        name: i002
+        widget: image
+      - label: Photo 3 · Composting
+        name: i003
+        widget: image
+      - label: Photo 4 · Mulching
+        name: i004
+        widget: image
+      - label: Photo 5 · Harvesting fruit
+        name: i005
+        widget: image
+      - label: Photo 6 · From branches to growing beds.
+        name: i006
+        widget: image
+    - label: Hero and background photographs
+      name: backgrounds
+      widget: object
+      collapsed: true
+      fields:
+      - label: Background 1 · Page hero
+        name: b001
+        widget: image
+  - name: gallery
+    label: Photo Gallery
+    file: content/gallery.json
+    format: json
+    fields:
+    - label: Page headings and descriptions
+      name: texts
+      widget: object
+      collapsed: true
+      fields:
+      - label: H1 · Life, in pictures.
+        name: t001
+        widget: text
+      - label: Under Life, in pictures. · A collection of moments from Lokahi Kai Or
+        name: t002
+        widget: text
+      - label: H2 · The land
+        name: t003
+        widget: text
+      - label: H2 · Spaces
+        name: t004
+        widget: text
+      - label: H2 · Community
+        name: t005
+        widget: text
+      - label: H2 · Come as you are.
+        name: t006
+        widget: text
+      - label: Under Come as you are. · Explore availability and the latest stay d
+        name: t007
+        widget: text
+    - label: Hero and background photographs
+      name: backgrounds
+      widget: object
+      collapsed: true
+      fields:
+      - label: Background 1 · Page hero
+        name: b001
+        widget: image
+  - name: site_settings
+    label: Site Settings / Booking Links
+    file: content/site.json
+    format: json
+    fields:
+    - label: Airbnb booking URL
+      name: airbnb_url
+      widget: string
+      pattern:
+      - ^https://(www\.)?airbnb\.com/.*$
+      - Use an Airbnb URL beginning with https://
+    - label: Worldpackers application URL
+      name: worldpackers_url
+      widget: string
+      pattern:
+      - ^https://(www\.)?worldpackers\.com/.*$
+      - Use a Worldpackers URL beginning with https://
+  - name: photo_journal
+    label: Gallery Photos (add / reorder / remove)
+    file: content/gallery-items.json
+    format: json
+    fields:
+    - label: Photos
+      name: photos
+      widget: list
+      summary: '{{fields.group}} · {{fields.caption}}'
+      fields:
+      - label: Category
+        name: group
+        widget: select
+        options:
+        - The land
+        - Spaces
+        - Community
+      - label: Photograph
+        name: image
+        widget: image
+      - label: Caption
+        name: caption
+        widget: string
+      - label: Alternative text (accessibility)
+        name: alt
+        widget: string
+        required: false
