@@ -3,7 +3,7 @@
 backend:
   name: github
   repo: carriew777/lokahi-kai-orchard
-  branch: full-site-cms
+  branch: main
 local_backend: true
 media_folder: assets
 public_folder: /assets
