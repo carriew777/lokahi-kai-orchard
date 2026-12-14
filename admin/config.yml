@@ -583,10 +583,6 @@ collections:
       name: navigation
       widget: list
       summary: '{{fields.label}}'
-      allow_add: false
-      allow_delete: false
-      min: 5
-      max: 5
       hint: Drag the five existing entries to change their order. Edit only their labels; each page destination stays fixed.
       fields:
       - label: Page identifier (fixed)
