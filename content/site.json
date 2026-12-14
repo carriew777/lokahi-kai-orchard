@@ -1,6 +1,4 @@
 {
-  "airbnb_url": "https://www.airbnb.com/rooms/1745751832558833372",
-  "worldpackers_url": "https://www.worldpackers.com/positions/58782",
   "navigation": [
     {
       "id": "home",
@@ -8,7 +6,7 @@
     },
     {
       "id": "stay",
-      "label": "Retreat & Stay"
+      "label": "Stay"
     },
     {
       "id": "work",
@@ -22,5 +20,7 @@
       "id": "gallery",
       "label": "Gallery"
     }
-  ]
+  ],
+  "airbnb_url": "https://www.airbnb.com/rooms/1745751832558833372",
+  "worldpackers_url": "https://www.worldpackers.com/positions/58782"
 }
