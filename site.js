@@ -38,6 +38,27 @@ document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click'
     get('data-cms-bg',data.backgrounds);
   }).catch(e=>console.warn('Page CMS content unavailable; showing built-in page content.',e));
   json('/content/site.json').then(data=>{
+    // Navigation labels and order are CMS-managed; destinations remain fixed in HTML.
+    // If data is incomplete or invalid, retain the original working navigation.
+    const entries=data.navigation;
+    const expected=['home','stay','work','orchard','gallery'];
+    const valid=Array.isArray(entries)&&entries.length===expected.length&&
+      entries.every(item=>item&&typeof item.id==='string'&&expected.includes(item.id)&&
+        typeof item.label==='string'&&item.label.trim().length>0&&item.label.trim().length<=40)&&
+      new Set(entries.map(item=>item.id)).size===expected.length;
+    if(valid){
+      const nav=document.querySelector('header #nav');
+      if(nav){
+        const anchors=new Map([...nav.querySelectorAll('a[data-cms-nav]')].map(a=>[a.dataset.cmsNav,a]));
+        if(expected.every(id=>anchors.has(id))){
+          for(const item of entries){
+            const a=anchors.get(item.id);
+            a.textContent=item.label.trim();
+            nav.appendChild(a);
+          }
+        }
+      }
+    }
     document.querySelectorAll('[data-cms-link]').forEach(a=>{
       const key=a.getAttribute('data-cms-link'),v=data[key];
       if(typeof v!=='string') return;

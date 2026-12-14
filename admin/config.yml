@@ -575,10 +575,25 @@ collections:
         name: b001
         widget: image
   - name: site_settings
-    label: Site Settings / Booking Links
+    label: Site Settings / Navigation & Links
     file: content/site.json
     format: json
     fields:
+    - label: Navigation menu (drag to reorder; edit labels)
+      name: navigation
+      widget: list
+      summary: '{{fields.label}}'
+      hint: Drag the five existing entries to change their order. Edit only their labels; each page destination stays fixed.
+      fields:
+      - label: Page identifier (fixed)
+        name: id
+        widget: hidden
+      - label: Menu tab text
+        name: label
+        widget: string
+        pattern:
+        - ^\S(?:.{0,38}\S)?$
+        - Enter a short label (1–40 characters).
     - label: Airbnb booking URL
       name: airbnb_url
       widget: string
