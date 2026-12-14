@@ -1,4 +1,26 @@
 {
   "airbnb_url": "https://www.airbnb.com/rooms/1745751832558833372",
-  "worldpackers_url": "https://www.worldpackers.com/positions/58782"
+  "worldpackers_url": "https://www.worldpackers.com/positions/58782",
+  "navigation": [
+    {
+      "id": "home",
+      "label": "Home"
+    },
+    {
+      "id": "stay",
+      "label": "Retreat & Stay"
+    },
+    {
+      "id": "work",
+      "label": "Work Trade"
+    },
+    {
+      "id": "orchard",
+      "label": "The Orchard"
+    },
+    {
+      "id": "gallery",
+      "label": "Gallery"
+    }
+  ]
 }
